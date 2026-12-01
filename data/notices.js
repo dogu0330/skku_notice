@@ -1,6 +1,226 @@
 /* 자동 생성 파일 - crawler/crawl.py 실행 결과 */
 window.NOTICES = [
   {
+    "id": "4fc7f50c9dc4dd6f",
+    "title": "홍보팀 촉탁직원 채용",
+    "source_site": "본교",
+    "category": "채용/모집",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142496",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
+    "first_seen_at": "2026-12-01T10:16:18+00:00"
+  },
+  {
+    "id": "5dfb481267381da6",
+    "title": "성균관대학교 삼성융합의과학원행정실 자체계약직원 모집",
+    "source_site": "본교",
+    "category": "채용/모집",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142532",
+    "crawled_at": "2026-12-01T10:16:18+00:00",
+    "first_seen_at": "2026-12-01T10:16:18+00:00"
+  },
+  {
+    "id": "a6d4f1658883c09f",
+    "title": "구종민 교수님 연구실 행정 직원 채용 안내",
+    "source_site": "본교",
+    "category": "채용/모집",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142519",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
+    "first_seen_at": "2026-12-01T10:16:18+00:00"
+  },
+  {
+    "id": "a3f7e81b01063067",
+    "title": "공과대학(산업공학과) 박사 후 연구원(연구원) 채용 안내",
+    "source_site": "본교",
+    "category": "채용/모집",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142489",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
+    "first_seen_at": "2026-11-30T14:40:43+00:00"
+  },
+  {
+    "id": "b3fc822a5cbf72d0",
+    "title": "☆5천원 기프티콘 지급(추첨)☆ 대학생의 생성형 AI 활용과 교수·학습 경험 설문조사",
+    "source_site": "본교",
+    "category": "채용/모집",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142531",
+    "crawled_at": "2026-12-01T10:16:18+00:00",
+    "first_seen_at": "2026-12-01T10:16:18+00:00"
+  },
+  {
+    "id": "0c10d6228d66cc09",
+    "title": "[한국장학재단] 2027학년도 1학기 국가장학금 1차 신청 기간 안내 (11/24~1/7)",
+    "source_site": "본교",
+    "category": "장학",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142179",
+    "crawled_at": "2026-12-01T10:16:18+00:00",
+    "first_seen_at": "2026-11-23T02:03:21+00:00"
+  },
+  {
+    "id": "ceb5a695139c513a",
+    "title": "[학생성공센터] 2026 학생성공멘토링 참여사례 공모전 개최",
+    "source_site": "본교",
+    "category": "일반",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142521",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
+    "first_seen_at": "2026-12-01T10:16:18+00:00"
+  },
+  {
+    "id": "58e8dbae2bc2c0b8",
+    "title": "[선착순] 온라인 실험 모집 (보상 5,000원) | 생성형 AI와 상호작용 연구",
+    "source_site": "본교",
+    "category": "채용/모집",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142461",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
+    "first_seen_at": "2026-11-30T03:00:43+00:00"
+  },
+  {
+    "id": "a88f41fbeb6a42f8",
+    "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
+    "source_site": "본교",
+    "category": "채용/모집",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142082",
+    "crawled_at": "2026-12-01T10:16:18+00:00",
+    "first_seen_at": "2026-11-18T03:12:13+00:00"
+  },
+  {
+    "id": "53212be43b66c2e8",
+    "title": "[국정전문대학원] 4단계 BK21 교육연구단 박사후 연구원 채용 공고",
+    "source_site": "본교",
+    "category": "채용/모집",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142534",
+    "crawled_at": "2026-12-01T10:16:18+00:00",
+    "first_seen_at": "2026-12-01T10:16:18+00:00"
+  },
+  {
+    "id": "1edaafe61d0ba17d",
+    "title": "[교수학습혁신센터] 2026학년도 겨울방학 “성균공부방 : Share via AI” 17기 모집",
+    "source_site": "본교",
+    "category": "채용/모집",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142181",
+    "crawled_at": "2026-12-01T10:16:18+00:00",
+    "first_seen_at": "2026-11-23T02:03:21+00:00"
+  },
+  {
+    "id": "040a6937c5cc119d",
+    "title": "[공과대학] 2026 겨울계절학기 공학기초수학1(ERC2010) 수강 정원 증원 안내",
+    "source_site": "공과대학",
+    "category": "수강신청공지",
+    "published_date": "2026-12-01",
+    "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138880&itemId=A0546F26E283E6FDDACFC2E699351D8A",
+    "crawled_at": "2026-12-01T10:16:31+00:00",
+    "first_seen_at": "2026-12-01T10:16:31+00:00"
+  },
+  {
+    "id": "f03f107c91bb2b73",
+    "title": "[SW학과] 기말고사 파이팅 간식 푸드트럭 이벤트",
+    "source_site": "소프트웨어학과",
+    "category": "일반",
+    "published_date": "2026-12-01",
+    "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=229296",
+    "crawled_at": "2026-12-01T10:16:36+00:00",
+    "first_seen_at": "2026-12-01T10:16:36+00:00"
+  },
+  {
+    "id": "5e7f7c11fa10e36d",
+    "title": "AI 장편영화 제작 기술 워크숍 참여 모집",
+    "source_site": "본교",
+    "category": "행사/세미나",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142537",
+    "crawled_at": "2026-12-01T10:16:18+00:00",
+    "first_seen_at": "2026-12-01T10:16:18+00:00"
+  },
+  {
+    "id": "4d06809156e51aa8",
+    "title": "2027년도 운해장학재단 제14기 장학생 선발 안내(~12.14(월) 09:00까지)",
+    "source_site": "본교",
+    "category": "장학",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142523",
+    "crawled_at": "2026-12-01T10:16:18+00:00",
+    "first_seen_at": "2026-12-01T10:16:18+00:00"
+  },
+  {
+    "id": "91cdbb8a6adb6350",
+    "title": "2027 글로벌경영학과 예비대학 조교 모집",
+    "source_site": "글로벌경영학과",
+    "category": "일반",
+    "published_date": "2026-12-01",
+    "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=229307",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
+    "first_seen_at": "2026-12-01T10:16:39+00:00"
+  },
+  {
+    "id": "e7b8e9dacf7fcea0",
+    "title": "2026학년도 2학기 기초자연과학영역(BSM) 공동시험(기말) 일정 및 장소 안내 [자연과학캠퍼스]",
+    "source_site": "본교",
+    "category": "학사",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142508",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
+    "first_seen_at": "2026-12-01T10:16:19+00:00"
+  },
+  {
+    "id": "75838251453cb41d",
+    "title": "2026학년도 2학기 3차 연구우수장학생 선발 결과 안내",
+    "source_site": "본교",
+    "category": "장학",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142492",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
+    "first_seen_at": "2026-12-01T10:16:19+00:00"
+  },
+  {
+    "id": "c65ba55ed6fe9e04",
+    "title": "2026 학생성공멘토링 참여사례 공모전 안내",
+    "source_site": "학생성공센터",
+    "category": "학부",
+    "published_date": "2026-12-01",
+    "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=68134",
+    "crawled_at": "2026-12-01T10:16:26+00:00",
+    "first_seen_at": "2026-12-01T10:16:26+00:00"
+  },
+  {
+    "id": "0f8d05022898f1b2",
+    "title": "(연장) 2027년도 세아해암학술장학재단 제35기 장학생 선발 안내(~12.07(월) 09:00까지)",
+    "source_site": "본교",
+    "category": "장학",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142223",
+    "crawled_at": "2026-12-01T10:16:18+00:00",
+    "first_seen_at": "2026-11-23T13:47:30+00:00"
+  },
+  {
+    "id": "b8e41c6f377f91c0",
+    "title": "(연장) 2027년도 세아해암학술장학재단 제35기 장학생 선발 안내(~12.07(월) 09:00까지)",
+    "source_site": "공과대학",
+    "category": "장학",
+    "published_date": "2026-12-01",
+    "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138884&itemId=ABB5A267673224D3A207F8BB6D680232",
+    "crawled_at": "2026-12-01T10:16:31+00:00",
+    "first_seen_at": "2026-12-01T10:16:31+00:00"
+  },
+  {
+    "id": "ca86d687b37d45a4",
+    "title": "(수정) [모집] 2026학년도 겨울계절학기 AI 부트캠프 수강생 모집 안내(~12/01까지)",
+    "source_site": "본교",
+    "category": "채용/모집",
+    "published_date": "2026-12-01",
+    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142240",
+    "crawled_at": "2026-12-01T10:16:18+00:00",
+    "first_seen_at": "2026-11-23T13:47:29+00:00"
+  },
+  {
     "id": "f3ba9f37ae29dd9b",
     "title": "사회과학대학 제42회 수선포럼 개최 안내: 2026.12.16.(수) 16:00~17:30",
     "source_site": "본교",
@@ -9,16 +229,6 @@ window.NOTICES = [
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142176",
     "crawled_at": "2026-11-30T03:00:43+00:00",
     "first_seen_at": "2026-11-22T12:05:55+00:00"
-  },
-  {
-    "id": "a3f7e81b01063067",
-    "title": "공과대학(산업공학과) 박사 후 연구원(연구원) 채용 안내",
-    "source_site": "본교",
-    "category": "채용/모집",
-    "published_date": "2026-11-30",
-    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142489",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
-    "first_seen_at": "2026-11-30T14:40:43+00:00"
   },
   {
     "id": "426648078dd091a3",
@@ -37,7 +247,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-30",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142482",
-    "crawled_at": "2026-11-30T14:40:43+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-30T14:40:43+00:00"
   },
   {
@@ -61,13 +271,23 @@ window.NOTICES = [
     "first_seen_at": "2026-11-30T03:00:43+00:00"
   },
   {
+    "id": "93ba095d6461e9a6",
+    "title": "[자연과학대학] 2026학년도 겨울 계절수업 증원 안내 (일반화학1 41,42분반)",
+    "source_site": "공과대학",
+    "category": "수강신청공지",
+    "published_date": "2026-11-30",
+    "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138880&itemId=5A98DD6DCF2EAC3677B59C9323CB5E39",
+    "crawled_at": "2026-12-01T10:16:31+00:00",
+    "first_seen_at": "2026-12-01T10:16:31+00:00"
+  },
+  {
     "id": "db9a6821b56e67b6",
     "title": "[인권센터] 2026 외국인 유학생 인권 실태조사(2026 Human Rights Survey for International Students)",
     "source_site": "본교",
     "category": "일반",
     "published_date": "2026-11-30",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142483",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-30T14:40:43+00:00"
   },
   {
@@ -87,7 +307,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-30",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142379",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-25T19:39:01+00:00"
   },
   {
@@ -111,16 +331,6 @@ window.NOTICES = [
     "first_seen_at": "2026-11-30T03:00:43+00:00"
   },
   {
-    "id": "58e8dbae2bc2c0b8",
-    "title": "[선착순] 온라인 실험 모집 (보상 5,000원) | 생성형 AI와 상호작용 연구",
-    "source_site": "본교",
-    "category": "채용/모집",
-    "published_date": "2026-11-30",
-    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142461",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
-    "first_seen_at": "2026-11-30T03:00:43+00:00"
-  },
-  {
     "id": "f48b6bc12d142c44",
     "title": "[반도체 설계 무료교육(Cadence)] SKKU 첨단 시스템 반도체 설계 & AI 분석 실무 프로젝트기반 과정 9기 모집 (~12/7까지)",
     "source_site": "본교",
@@ -137,18 +347,8 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-30",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142470",
-    "crawled_at": "2026-11-30T14:40:43+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-30T14:40:43+00:00"
-  },
-  {
-    "id": "a88f41fbeb6a42f8",
-    "title": "[대학혁신과공유센터] 제26회 융합기초프로젝트 참가자 모집(~12.23 수까지)",
-    "source_site": "본교",
-    "category": "채용/모집",
-    "published_date": "2026-11-30",
-    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142082",
-    "crawled_at": "2026-11-30T14:40:43+00:00",
-    "first_seen_at": "2026-11-18T03:12:13+00:00"
   },
   {
     "id": "77da3ccab168d8a8",
@@ -157,7 +357,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-30",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142472",
-    "crawled_at": "2026-11-30T14:40:43+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-30T14:40:43+00:00"
   },
   {
@@ -167,18 +367,18 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-30",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142377",
-    "crawled_at": "2026-11-30T14:40:43+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-25T19:39:01+00:00"
   },
   {
-    "id": "1edaafe61d0ba17d",
-    "title": "[교수학습혁신센터] 2026학년도 겨울방학 “성균공부방 : Share via AI” 17기 모집",
-    "source_site": "본교",
-    "category": "채용/모집",
+    "id": "ed3da18c59b4966c",
+    "title": "Mental Care 프로그램(멘탈 오케스트라) 안내",
+    "source_site": "학생성공센터",
+    "category": "대학원",
     "published_date": "2026-11-30",
-    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142181",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
-    "first_seen_at": "2026-11-23T02:03:21+00:00"
+    "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=68125",
+    "crawled_at": "2026-12-01T10:16:26+00:00",
+    "first_seen_at": "2026-12-01T10:16:26+00:00"
   },
   {
     "id": "13f6f8aad9487c90",
@@ -207,7 +407,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-30",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142007",
-    "crawled_at": "2026-11-30T14:40:43+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-16T12:10:43+00:00"
   },
   {
@@ -217,18 +417,8 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-30",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142201",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-23T13:47:29+00:00"
-  },
-  {
-    "id": "0f8d05022898f1b2",
-    "title": "2027년도 세아해암학술장학재단 제35기 장학생 선발 안내",
-    "source_site": "본교",
-    "category": "장학",
-    "published_date": "2026-11-30",
-    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142223",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
-    "first_seen_at": "2026-11-23T13:47:30+00:00"
   },
   {
     "id": "ac265c0ff99aa4bb",
@@ -237,7 +427,7 @@ window.NOTICES = [
     "category": "장학",
     "published_date": "2026-11-30",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142485",
-    "crawled_at": "2026-11-30T14:40:43+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-30T14:40:43+00:00"
   },
   {
@@ -257,7 +447,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-30",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142418",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-26T13:19:25+00:00"
   },
   {
@@ -267,7 +457,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-30",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142490",
-    "crawled_at": "2026-11-30T14:40:43+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-30T14:40:43+00:00"
   },
   {
@@ -297,7 +487,7 @@ window.NOTICES = [
     "category": "대학원",
     "published_date": "2026-11-27",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=68082",
-    "crawled_at": "2026-11-30T03:00:52+00:00",
+    "crawled_at": "2026-12-01T10:16:26+00:00",
     "first_seen_at": "2026-11-27T03:51:31+00:00"
   },
   {
@@ -307,7 +497,7 @@ window.NOTICES = [
     "category": "대학원",
     "published_date": "2026-11-27",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=68083",
-    "crawled_at": "2026-11-30T03:00:52+00:00",
+    "crawled_at": "2026-12-01T10:16:26+00:00",
     "first_seen_at": "2026-11-27T03:51:31+00:00"
   },
   {
@@ -317,7 +507,7 @@ window.NOTICES = [
     "category": "대학원",
     "published_date": "2026-11-27",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=68084",
-    "crawled_at": "2026-11-30T03:00:52+00:00",
+    "crawled_at": "2026-12-01T10:16:26+00:00",
     "first_seen_at": "2026-11-27T03:51:31+00:00"
   },
   {
@@ -327,7 +517,7 @@ window.NOTICES = [
     "category": "대학원",
     "published_date": "2026-11-27",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=68090",
-    "crawled_at": "2026-11-30T03:00:52+00:00",
+    "crawled_at": "2026-12-01T10:16:26+00:00",
     "first_seen_at": "2026-11-27T03:51:31+00:00"
   },
   {
@@ -337,7 +527,7 @@ window.NOTICES = [
     "category": "대학원",
     "published_date": "2026-11-27",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=68089",
-    "crawled_at": "2026-11-30T03:00:52+00:00",
+    "crawled_at": "2026-12-01T10:16:26+00:00",
     "first_seen_at": "2026-11-27T03:51:31+00:00"
   },
   {
@@ -347,7 +537,7 @@ window.NOTICES = [
     "category": "대학원",
     "published_date": "2026-11-27",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=68088",
-    "crawled_at": "2026-11-30T03:00:52+00:00",
+    "crawled_at": "2026-12-01T10:16:26+00:00",
     "first_seen_at": "2026-11-27T03:51:31+00:00"
   },
   {
@@ -537,7 +727,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-26",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142417",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-26T13:19:25+00:00"
   },
   {
@@ -617,7 +807,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-26",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=229143",
-    "crawled_at": "2026-11-30T14:41:56+00:00",
+    "crawled_at": "2026-12-01T10:16:36+00:00",
     "first_seen_at": "2026-11-26T13:20:00+00:00"
   },
   {
@@ -647,7 +837,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-25",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142385",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-25T19:39:01+00:00"
   },
   {
@@ -681,23 +871,13 @@ window.NOTICES = [
     "first_seen_at": "2026-11-25T19:39:01+00:00"
   },
   {
-    "id": "0c10d6228d66cc09",
-    "title": "[한국장학재단] 2027학년도 1학기 국가장학금 1차 신청 기간 안내 (11/24~1/7)",
-    "source_site": "본교",
-    "category": "장학",
-    "published_date": "2026-11-25",
-    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142179",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
-    "first_seen_at": "2026-11-23T02:03:21+00:00"
-  },
-  {
     "id": "681f4cf99d033176",
     "title": "[한국장학재단] 2027학년도 1학기 국가장학금 1차 신청 기간 안내 (11/24~1/7)",
     "source_site": "글로벌경영학과",
     "category": "장학",
     "published_date": "2026-11-25",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=229053",
-    "crawled_at": "2026-11-30T14:41:58+00:00",
+    "crawled_at": "2026-12-01T10:16:39+00:00",
     "first_seen_at": "2026-11-25T19:39:50+00:00"
   },
   {
@@ -717,7 +897,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-25",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=229087",
-    "crawled_at": "2026-11-30T14:41:58+00:00",
+    "crawled_at": "2026-12-01T10:16:39+00:00",
     "first_seen_at": "2026-11-25T19:39:50+00:00"
   },
   {
@@ -727,7 +907,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-25",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142229",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-23T13:47:29+00:00"
   },
   {
@@ -757,7 +937,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-25",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142376",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-11-25T19:39:01+00:00"
   },
   {
@@ -777,7 +957,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-25",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=229024",
-    "crawled_at": "2026-11-30T14:41:56+00:00",
+    "crawled_at": "2026-12-01T10:16:36+00:00",
     "first_seen_at": "2026-11-25T04:39:48+00:00"
   },
   {
@@ -797,7 +977,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-11-25",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=229078",
-    "crawled_at": "2026-11-30T14:41:56+00:00",
+    "crawled_at": "2026-12-01T10:16:36+00:00",
     "first_seen_at": "2026-11-25T19:39:45+00:00"
   },
   {
@@ -847,7 +1027,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-24",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228975",
-    "crawled_at": "2026-11-30T14:41:56+00:00",
+    "crawled_at": "2026-12-01T10:16:36+00:00",
     "first_seen_at": "2026-11-25T04:39:48+00:00"
   },
   {
@@ -917,7 +1097,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-11-24",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=228967",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-24T20:26:22+00:00"
   },
   {
@@ -927,7 +1107,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-11-24",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=228968",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-24T20:26:22+00:00"
   },
   {
@@ -1027,18 +1207,8 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-11-23",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228882",
-    "crawled_at": "2026-11-30T14:41:56+00:00",
+    "crawled_at": "2026-12-01T10:16:36+00:00",
     "first_seen_at": "2026-11-23T13:48:40+00:00"
-  },
-  {
-    "id": "ca86d687b37d45a4",
-    "title": "[모집] 2026학년도 겨울계절학기 AI 부트캠프 수강생 모집 안내(~12/06까지)",
-    "source_site": "본교",
-    "category": "채용/모집",
-    "published_date": "2026-11-23",
-    "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=142240",
-    "crawled_at": "2026-11-23T13:47:29+00:00",
-    "first_seen_at": "2026-11-23T13:47:29+00:00"
   },
   {
     "id": "1a5d3ac6e5eab66a",
@@ -1057,7 +1227,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-23",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228861",
-    "crawled_at": "2026-11-30T14:41:56+00:00",
+    "crawled_at": "2026-12-01T10:16:36+00:00",
     "first_seen_at": "2026-11-23T02:03:40+00:00"
   },
   {
@@ -1067,7 +1237,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-23",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228900",
-    "crawled_at": "2026-11-30T14:41:56+00:00",
+    "crawled_at": "2026-12-01T10:16:36+00:00",
     "first_seen_at": "2026-11-23T13:48:40+00:00"
   },
   {
@@ -1117,7 +1287,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-23",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228879",
-    "crawled_at": "2026-11-30T14:41:56+00:00",
+    "crawled_at": "2026-12-01T10:16:36+00:00",
     "first_seen_at": "2026-11-23T02:03:40+00:00"
   },
   {
@@ -1137,7 +1307,7 @@ window.NOTICES = [
     "category": "학부",
     "published_date": "2026-11-20",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67969",
-    "crawled_at": "2026-11-30T03:00:52+00:00",
+    "crawled_at": "2026-12-01T10:16:26+00:00",
     "first_seen_at": "2026-11-20T12:17:49+00:00"
   },
   {
@@ -1187,7 +1357,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-20",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228789",
-    "crawled_at": "2026-11-30T14:41:56+00:00",
+    "crawled_at": "2026-12-01T10:16:36+00:00",
     "first_seen_at": "2026-11-20T12:18:00+00:00"
   },
   {
@@ -1207,7 +1377,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-19",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138883&itemId=0792454DC44B8F140E80A49DD39A49A2",
-    "crawled_at": "2026-11-30T03:00:57+00:00",
+    "crawled_at": "2026-12-01T10:16:31+00:00",
     "first_seen_at": "2026-11-19T02:52:27+00:00"
   },
   {
@@ -1257,7 +1427,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-19",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228767",
-    "crawled_at": "2026-11-30T14:41:56+00:00",
+    "crawled_at": "2026-12-01T10:16:37+00:00",
     "first_seen_at": "2026-11-19T12:18:09+00:00"
   },
   {
@@ -1287,7 +1457,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-11-19",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=228757",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-19T02:52:34+00:00"
   },
   {
@@ -1297,7 +1467,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-11-19",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=228759",
-    "crawled_at": "2026-11-30T14:41:58+00:00",
+    "crawled_at": "2026-12-01T10:16:39+00:00",
     "first_seen_at": "2026-11-19T02:52:34+00:00"
   },
   {
@@ -1317,7 +1487,7 @@ window.NOTICES = [
     "category": "대학원",
     "published_date": "2026-11-19",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67933",
-    "crawled_at": "2026-11-30T03:00:52+00:00",
+    "crawled_at": "2026-12-01T10:16:26+00:00",
     "first_seen_at": "2026-11-19T02:52:24+00:00"
   },
   {
@@ -1377,7 +1547,7 @@ window.NOTICES = [
     "category": "장학",
     "published_date": "2026-11-18",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=228690",
-    "crawled_at": "2026-11-30T14:41:58+00:00",
+    "crawled_at": "2026-12-01T10:16:39+00:00",
     "first_seen_at": "2026-11-18T03:12:37+00:00"
   },
   {
@@ -1487,7 +1657,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-17",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228658",
-    "crawled_at": "2026-11-30T14:41:57+00:00",
+    "crawled_at": "2026-12-01T10:16:37+00:00",
     "first_seen_at": "2026-11-17T18:51:16+00:00"
   },
   {
@@ -1517,7 +1687,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-17",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228670",
-    "crawled_at": "2026-11-30T14:41:57+00:00",
+    "crawled_at": "2026-12-01T10:16:37+00:00",
     "first_seen_at": "2026-11-17T18:51:16+00:00"
   },
   {
@@ -1527,7 +1697,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-17",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228605",
-    "crawled_at": "2026-11-30T14:41:57+00:00",
+    "crawled_at": "2026-12-01T10:16:37+00:00",
     "first_seen_at": "2026-11-17T04:14:08+00:00"
   },
   {
@@ -1567,7 +1737,7 @@ window.NOTICES = [
     "category": "일반",
     "published_date": "2026-11-17",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138886&itemId=BE5956A20B2E105C43AE401073AC43FA",
-    "crawled_at": "2026-11-30T03:00:57+00:00",
+    "crawled_at": "2026-12-01T10:16:31+00:00",
     "first_seen_at": "2026-11-17T18:51:12+00:00"
   },
   {
@@ -1627,7 +1797,7 @@ window.NOTICES = [
     "category": "일반",
     "published_date": "2026-11-16",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67889",
-    "crawled_at": "2026-11-30T03:00:52+00:00",
+    "crawled_at": "2026-12-01T10:16:28+00:00",
     "first_seen_at": "2026-11-16T12:10:48+00:00"
   },
   {
@@ -1687,7 +1857,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-16",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228591",
-    "crawled_at": "2026-11-30T14:41:57+00:00",
+    "crawled_at": "2026-12-01T10:16:37+00:00",
     "first_seen_at": "2026-11-16T12:10:55+00:00"
   },
   {
@@ -1727,7 +1897,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-16",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228566",
-    "crawled_at": "2026-11-30T14:41:57+00:00",
+    "crawled_at": "2026-12-01T10:16:37+00:00",
     "first_seen_at": "2026-11-16T12:10:55+00:00"
   },
   {
@@ -1757,7 +1927,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-16",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=228531",
-    "crawled_at": "2026-11-30T14:41:58+00:00",
+    "crawled_at": "2026-12-01T10:16:39+00:00",
     "first_seen_at": "2026-11-16T01:28:24+00:00"
   },
   {
@@ -1807,7 +1977,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-11-16",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=228557",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-11-16T12:10:45+00:00"
   },
   {
@@ -1927,7 +2097,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-13",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228504",
-    "crawled_at": "2026-11-30T14:41:57+00:00",
+    "crawled_at": "2026-12-01T10:16:37+00:00",
     "first_seen_at": "2026-11-13T11:40:48+00:00"
   },
   {
@@ -2067,7 +2237,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-12",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=228436",
-    "crawled_at": "2026-11-30T14:41:58+00:00",
+    "crawled_at": "2026-12-01T10:16:39+00:00",
     "first_seen_at": "2026-11-12T02:35:18+00:00"
   },
   {
@@ -2087,7 +2257,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-12",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228454",
-    "crawled_at": "2026-11-30T14:41:57+00:00",
+    "crawled_at": "2026-12-01T10:16:37+00:00",
     "first_seen_at": "2026-11-12T11:57:39+00:00"
   },
   {
@@ -2097,7 +2267,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-12",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228452",
-    "crawled_at": "2026-11-30T14:41:57+00:00",
+    "crawled_at": "2026-12-01T10:16:37+00:00",
     "first_seen_at": "2026-11-12T11:57:39+00:00"
   },
   {
@@ -2107,7 +2277,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-12",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228441",
-    "crawled_at": "2026-11-30T14:41:57+00:00",
+    "crawled_at": "2026-12-01T10:16:37+00:00",
     "first_seen_at": "2026-11-12T11:57:39+00:00"
   },
   {
@@ -2147,7 +2317,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-12",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=228429",
-    "crawled_at": "2026-11-30T14:41:58+00:00",
+    "crawled_at": "2026-12-01T10:16:39+00:00",
     "first_seen_at": "2026-11-12T02:35:18+00:00"
   },
   {
@@ -2267,7 +2437,7 @@ window.NOTICES = [
     "category": "학부",
     "published_date": "2026-11-10",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67818",
-    "crawled_at": "2026-11-30T03:00:52+00:00",
+    "crawled_at": "2026-12-01T10:16:28+00:00",
     "first_seen_at": "2026-11-10T11:55:09+00:00"
   },
   {
@@ -2327,7 +2497,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-10",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=228301",
-    "crawled_at": "2026-11-30T14:41:58+00:00",
+    "crawled_at": "2026-12-01T10:16:39+00:00",
     "first_seen_at": "2026-11-10T03:52:45+00:00"
   },
   {
@@ -2467,7 +2637,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-11-10",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=228331",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-11-10T11:55:05+00:00"
   },
   {
@@ -2527,7 +2697,7 @@ window.NOTICES = [
     "category": "일반",
     "published_date": "2026-11-09",
     "original_url": "https://www.skku.edu/skku/campus/skk_comm/notice01.do?mode=view&articleNo=140492",
-    "crawled_at": "2026-11-30T14:40:45+00:00",
+    "crawled_at": "2026-12-01T10:16:19+00:00",
     "first_seen_at": "2026-10-12T11:24:58+00:00"
   },
   {
@@ -2637,7 +2807,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-09",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=228228",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-11-09T12:16:47+00:00"
   },
   {
@@ -2647,7 +2817,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-09",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=228230",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-11-09T12:16:47+00:00"
   },
   {
@@ -2657,7 +2827,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-11-09",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=228255",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-11-09T12:16:47+00:00"
   },
   {
@@ -2697,7 +2867,7 @@ window.NOTICES = [
     "category": "일반",
     "published_date": "2026-11-06",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138886&itemId=8A0F2B6797484328099AD5A66AF8CB92",
-    "crawled_at": "2026-11-30T03:00:57+00:00",
+    "crawled_at": "2026-12-01T10:16:31+00:00",
     "first_seen_at": "2026-11-06T11:40:14+00:00"
   },
   {
@@ -2707,7 +2877,7 @@ window.NOTICES = [
     "category": "학부",
     "published_date": "2026-11-06",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67772",
-    "crawled_at": "2026-11-30T03:00:54+00:00",
+    "crawled_at": "2026-12-01T10:16:28+00:00",
     "first_seen_at": "2026-11-06T11:40:11+00:00"
   },
   {
@@ -2717,7 +2887,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-06",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138885&itemId=CFB05AE6F541E3D065FBA66E658A915B",
-    "crawled_at": "2026-11-30T03:00:57+00:00",
+    "crawled_at": "2026-12-01T10:16:31+00:00",
     "first_seen_at": "2026-11-06T11:40:14+00:00"
   },
   {
@@ -2727,7 +2897,7 @@ window.NOTICES = [
     "category": "대학원",
     "published_date": "2026-11-06",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67769",
-    "crawled_at": "2026-11-30T03:00:54+00:00",
+    "crawled_at": "2026-12-01T10:16:28+00:00",
     "first_seen_at": "2026-11-06T01:52:28+00:00"
   },
   {
@@ -2767,7 +2937,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-11-06",
     "original_url": "https://cse.skku.edu/cse/notice.do?mode=view&articleNo=228159",
-    "crawled_at": "2026-11-30T14:41:57+00:00",
+    "crawled_at": "2026-12-01T10:16:37+00:00",
     "first_seen_at": "2026-11-06T01:52:42+00:00"
   },
   {
@@ -2847,7 +3017,7 @@ window.NOTICES = [
     "category": "학부",
     "published_date": "2026-11-05",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67759",
-    "crawled_at": "2026-11-30T03:00:54+00:00",
+    "crawled_at": "2026-12-01T10:16:28+00:00",
     "first_seen_at": "2026-11-05T01:53:04+00:00"
   },
   {
@@ -2987,7 +3157,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-04",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138883&itemId=1D201B49A27DC1E76D74339272E4C414",
-    "crawled_at": "2026-11-30T03:00:57+00:00",
+    "crawled_at": "2026-12-01T10:16:31+00:00",
     "first_seen_at": "2026-11-04T11:41:45+00:00"
   },
   {
@@ -3057,7 +3227,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-04",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138883&itemId=6E2005DBD86FB417740AA2217F19F765",
-    "crawled_at": "2026-11-30T03:00:57+00:00",
+    "crawled_at": "2026-12-01T10:16:31+00:00",
     "first_seen_at": "2026-11-04T11:41:45+00:00"
   },
   {
@@ -3097,7 +3267,7 @@ window.NOTICES = [
     "category": "대학원",
     "published_date": "2026-11-03",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67659",
-    "crawled_at": "2026-11-30T03:00:54+00:00",
+    "crawled_at": "2026-12-01T10:16:28+00:00",
     "first_seen_at": "2026-11-03T03:07:51+00:00"
   },
   {
@@ -3107,7 +3277,7 @@ window.NOTICES = [
     "category": "대학원",
     "published_date": "2026-11-03",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67660",
-    "crawled_at": "2026-11-30T03:00:54+00:00",
+    "crawled_at": "2026-12-01T10:16:28+00:00",
     "first_seen_at": "2026-11-03T03:07:51+00:00"
   },
   {
@@ -3117,7 +3287,7 @@ window.NOTICES = [
     "category": "일반",
     "published_date": "2026-11-03",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227974",
-    "crawled_at": "2026-11-30T14:41:58+00:00",
+    "crawled_at": "2026-12-01T10:16:39+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -3137,7 +3307,7 @@ window.NOTICES = [
     "category": "학부",
     "published_date": "2026-11-03",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67652",
-    "crawled_at": "2026-11-30T03:00:54+00:00",
+    "crawled_at": "2026-12-01T10:16:28+00:00",
     "first_seen_at": "2026-11-03T03:07:51+00:00"
   },
   {
@@ -3207,7 +3377,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-03",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227953",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -3217,7 +3387,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-03",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227954",
-    "crawled_at": "2026-11-30T14:41:58+00:00",
+    "crawled_at": "2026-12-01T10:16:39+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -3277,7 +3447,7 @@ window.NOTICES = [
     "category": "수강신청",
     "published_date": "2026-11-03",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227955",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -3337,7 +3507,7 @@ window.NOTICES = [
     "category": "학부",
     "published_date": "2026-11-02",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67639",
-    "crawled_at": "2026-11-30T03:00:54+00:00",
+    "crawled_at": "2026-12-01T10:16:28+00:00",
     "first_seen_at": "2026-11-02T11:46:19+00:00"
   },
   {
@@ -3397,7 +3567,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-11-02",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227892",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -3407,7 +3577,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-11-02",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138883&itemId=5D25B739BB74F4B570EE03599BE552BB",
-    "crawled_at": "2026-11-30T03:00:57+00:00",
+    "crawled_at": "2026-12-01T10:16:31+00:00",
     "first_seen_at": "2026-11-02T11:46:24+00:00"
   },
   {
@@ -3497,7 +3667,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-10-30",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227637",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -3527,7 +3697,7 @@ window.NOTICES = [
     "category": "대학원",
     "published_date": "2026-10-29",
     "original_url": "https://success.skku.edu/success/notice.do?mode=view&articleNo=67542",
-    "crawled_at": "2026-11-30T03:00:54+00:00",
+    "crawled_at": "2026-12-01T10:16:28+00:00",
     "first_seen_at": "2026-10-29T10:31:27+00:00"
   },
   {
@@ -3567,7 +3737,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-10-29",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138885&itemId=9D8F6021B80D10E64BF495B8ADECD1E9",
-    "crawled_at": "2026-11-30T03:00:57+00:00",
+    "crawled_at": "2026-12-01T10:16:33+00:00",
     "first_seen_at": "2026-10-29T10:31:31+00:00"
   },
   {
@@ -3617,7 +3787,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-10-29",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=227526",
-    "crawled_at": "2026-11-30T03:00:49+00:00",
+    "crawled_at": "2026-12-01T10:16:22+00:00",
     "first_seen_at": "2026-10-30T10:30:56+00:00"
   },
   {
@@ -3717,7 +3887,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-10-28",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227498",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -3757,7 +3927,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-10-28",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138883&itemId=DE9A94F48DD6F95987EFC35D4FDBDF1A",
-    "crawled_at": "2026-11-30T03:00:57+00:00",
+    "crawled_at": "2026-12-01T10:16:33+00:00",
     "first_seen_at": "2026-10-29T10:31:31+00:00"
   },
   {
@@ -3777,7 +3947,7 @@ window.NOTICES = [
     "category": "장학",
     "published_date": "2026-10-28",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=227482",
-    "crawled_at": "2026-11-30T03:00:49+00:00",
+    "crawled_at": "2026-12-01T10:16:22+00:00",
     "first_seen_at": "2026-10-30T10:30:56+00:00"
   },
   {
@@ -3797,7 +3967,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-10-28",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227499",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -3817,7 +3987,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-10-27",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=227406",
-    "crawled_at": "2026-11-30T03:00:49+00:00",
+    "crawled_at": "2026-12-01T10:16:22+00:00",
     "first_seen_at": "2026-10-30T10:30:56+00:00"
   },
   {
@@ -4097,7 +4267,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-10-26",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227312",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -4107,7 +4277,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-10-26",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138883&itemId=75E78CAE67BBD6B25D76AACF36ED761F",
-    "crawled_at": "2026-11-30T03:00:57+00:00",
+    "crawled_at": "2026-12-01T10:16:33+00:00",
     "first_seen_at": "2026-10-26T16:21:24+00:00"
   },
   {
@@ -4297,7 +4467,7 @@ window.NOTICES = [
     "category": "장학",
     "published_date": "2026-10-23",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=227256",
-    "crawled_at": "2026-11-30T03:00:49+00:00",
+    "crawled_at": "2026-12-01T10:16:22+00:00",
     "first_seen_at": "2026-10-23T00:13:56+00:00"
   },
   {
@@ -4447,7 +4617,7 @@ window.NOTICES = [
     "category": "장학",
     "published_date": "2026-10-22",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227236",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -4457,7 +4627,7 @@ window.NOTICES = [
     "category": "장학",
     "published_date": "2026-10-22",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227235",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -4607,7 +4777,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-10-21",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=227148",
-    "crawled_at": "2026-11-30T03:00:49+00:00",
+    "crawled_at": "2026-12-01T10:16:22+00:00",
     "first_seen_at": "2026-10-22T00:17:32+00:00"
   },
   {
@@ -4617,7 +4787,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-10-21",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227196",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -4707,7 +4877,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-10-20",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138883&itemId=C3079B4D84B3D97C2004255F2330F8F3",
-    "crawled_at": "2026-11-30T03:00:59+00:00",
+    "crawled_at": "2026-12-01T10:16:33+00:00",
     "first_seen_at": "2026-10-20T08:58:51+00:00"
   },
   {
@@ -4787,7 +4957,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-10-20",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138885&itemId=CE1A668E9460BE4CF47A223F2708757A",
-    "crawled_at": "2026-11-30T03:00:59+00:00",
+    "crawled_at": "2026-12-01T10:16:33+00:00",
     "first_seen_at": "2026-10-20T08:58:51+00:00"
   },
   {
@@ -4907,7 +5077,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-10-19",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=227050",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -4937,7 +5107,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-10-19",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=227020",
-    "crawled_at": "2026-11-30T03:00:49+00:00",
+    "crawled_at": "2026-12-01T10:16:22+00:00",
     "first_seen_at": "2026-10-20T00:46:50+00:00"
   },
   {
@@ -5047,7 +5217,7 @@ window.NOTICES = [
     "category": "장학",
     "published_date": "2026-10-16",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=226972",
-    "crawled_at": "2026-11-30T03:00:49+00:00",
+    "crawled_at": "2026-12-01T10:16:22+00:00",
     "first_seen_at": "2026-10-15T23:57:23+00:00"
   },
   {
@@ -5227,7 +5397,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-10-15",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138885&itemId=F4B2E9EABE7EC2B247AC7FDE8C5594F4",
-    "crawled_at": "2026-11-30T03:00:59+00:00",
+    "crawled_at": "2026-12-01T10:16:33+00:00",
     "first_seen_at": "2026-10-15T08:40:00+00:00"
   },
   {
@@ -5467,7 +5637,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-10-13",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=226823",
-    "crawled_at": "2026-11-30T03:00:49+00:00",
+    "crawled_at": "2026-12-01T10:16:22+00:00",
     "first_seen_at": "2026-10-13T02:45:24+00:00"
   },
   {
@@ -5477,7 +5647,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-10-13",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=226824",
-    "crawled_at": "2026-11-30T03:00:49+00:00",
+    "crawled_at": "2026-12-01T10:16:22+00:00",
     "first_seen_at": "2026-10-13T02:45:24+00:00"
   },
   {
@@ -5617,7 +5787,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-10-12",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138879&itemId=BBA17E2B74D7FB515933883E51C02C5C",
-    "crawled_at": "2026-11-30T03:00:59+00:00",
+    "crawled_at": "2026-12-01T10:16:33+00:00",
     "first_seen_at": "2026-10-12T11:25:41+00:00"
   },
   {
@@ -5627,7 +5797,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-10-12",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138879&itemId=FC74C008F75EBCC65F60E51FBAC080E2",
-    "crawled_at": "2026-11-30T03:00:59+00:00",
+    "crawled_at": "2026-12-01T10:16:33+00:00",
     "first_seen_at": "2026-10-12T11:25:41+00:00"
   },
   {
@@ -6357,7 +6527,7 @@ window.NOTICES = [
     "category": "장학",
     "published_date": "2026-10-02",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=226408",
-    "crawled_at": "2026-11-30T03:00:49+00:00",
+    "crawled_at": "2026-12-01T10:16:22+00:00",
     "first_seen_at": "2026-10-02T10:07:09+00:00"
   },
   {
@@ -6367,7 +6537,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-10-02",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138885&itemId=969B7502B07942543B48A420EEE2CF9B",
-    "crawled_at": "2026-11-30T03:00:59+00:00",
+    "crawled_at": "2026-12-01T10:16:33+00:00",
     "first_seen_at": "2026-10-02T10:07:16+00:00"
   },
   {
@@ -6517,7 +6687,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-10-01",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=226314",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-10-01T10:31:55+00:00"
   },
   {
@@ -6527,7 +6697,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-10-01",
     "original_url": "https://enc.skku.edu/enc/notice.do?mode=view&link=null&viewBoardId=138885&itemId=0CB2F325DF04FB54586BA712793C4044",
-    "crawled_at": "2026-11-30T03:00:59+00:00",
+    "crawled_at": "2026-12-01T10:16:33+00:00",
     "first_seen_at": "2026-10-01T10:32:01+00:00"
   },
   {
@@ -6637,7 +6807,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-09-29",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=226165",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-09-29T10:12:00+00:00"
   },
   {
@@ -6927,7 +7097,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-09-22",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=225996",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-09-22T08:52:15+00:00"
   },
   {
@@ -7017,7 +7187,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-09-21",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=225867",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-09-21T09:22:35+00:00"
   },
   {
@@ -7557,7 +7727,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-09-15",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=225516",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-09-15T00:03:32+00:00"
   },
   {
@@ -7567,7 +7737,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-09-15",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=225518",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-09-15T00:03:32+00:00"
   },
   {
@@ -7847,7 +8017,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-09-11",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=225357",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-09-11T08:22:53+00:00"
   },
   {
@@ -7937,7 +8107,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-09-10",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=225279",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-09-10T08:28:17+00:00"
   },
   {
@@ -7957,7 +8127,7 @@ window.NOTICES = [
     "category": "행사/세미나",
     "published_date": "2026-09-10",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=225241",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-09-10T08:28:17+00:00"
   },
   {
@@ -8127,7 +8297,7 @@ window.NOTICES = [
     "category": "채용/모집",
     "published_date": "2026-09-09",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=225189",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-09-09T08:26:30+00:00"
   },
   {
@@ -9067,7 +9237,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-09-02",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=224702",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -9077,7 +9247,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-09-02",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=224700",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -11127,7 +11297,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-07-07",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=221838",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -11137,7 +11307,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-07-07",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=221834",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -11777,7 +11947,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2026-01-05",
     "original_url": "https://mech.skku.edu/me/notice.do?mode=view&articleNo=211502",
-    "crawled_at": "2026-11-30T03:00:51+00:00",
+    "crawled_at": "2026-12-01T10:16:24+00:00",
     "first_seen_at": "2026-08-19T10:17:10+00:00"
   },
   {
@@ -11787,7 +11957,7 @@ window.NOTICES = [
     "category": "일반",
     "published_date": "2024-08-26",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=179446",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -11797,7 +11967,7 @@ window.NOTICES = [
     "category": "장학",
     "published_date": "2024-07-09",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=174680",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -11807,7 +11977,7 @@ window.NOTICES = [
     "category": "학사",
     "published_date": "2023-06-29",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=158881",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -11817,7 +11987,7 @@ window.NOTICES = [
     "category": "일반",
     "published_date": "2022-06-09",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=135716",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   },
   {
@@ -11827,7 +11997,7 @@ window.NOTICES = [
     "category": "일반",
     "published_date": "2019-12-26",
     "original_url": "https://globalbiz.skku.edu/gba/notice.do?mode=view&articleNo=90640",
-    "crawled_at": "2026-11-30T14:42:00+00:00",
+    "crawled_at": "2026-12-01T10:16:40+00:00",
     "first_seen_at": "2026-11-03T11:26:56+00:00"
   }
 ];
